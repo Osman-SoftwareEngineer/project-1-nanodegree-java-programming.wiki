@@ -27,3 +27,9 @@ An important thing to notice about this architecture is how we use layers to sup
 > Layering is achieved by ensuring there are no cross-communication calls from one layer to another.
 
 For example, a UI component should never communicate directly with a service. This would expose the service implementation to the UI and make it difficult for us to change it out later.
+
+# References
+1. https://www.udacity.com
+
+# Disclaimer
+The verbiage in this page is taken from Udacity's java programming nanodegree program under "Fair Use" doctrine and is only for the purpose such as criticism, comment & teaching.
