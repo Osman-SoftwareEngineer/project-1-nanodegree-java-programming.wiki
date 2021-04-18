@@ -5,7 +5,7 @@ Remembering and applying these requirements will be easiest if you notice the re
 
 > Note: You don't need to memorize the information here—rather, you’ll want to refer to these requirements as you build your application. We suggest that you either print this page or open it in a new tab.
 
-User Scenarios
+## User Scenarios
 
 The application provides four user scenarios:
 
