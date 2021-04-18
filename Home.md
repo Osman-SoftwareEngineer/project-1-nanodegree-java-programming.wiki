@@ -1,4 +1,3 @@
-Welcome to the project-1-nanodegree-java-programming wiki!
 
 # [Hotel Reservation Application](https://www.youtube.com/watch?v=i8Cyjfy3r4I)
 In this project, a student will be designing and implementing a Java hotel reservation application. The hotel reservation application will allow customers to find and book a hotel room based on room availability. This project will demonstrate student's abilities to design classes using OOP, organize and process data with collections, and use common Java types.
