@@ -21,8 +21,8 @@ The application provides four user scenarios:
 The application provides four administrative scenarios:
 
 * **Displaying all customers accounts.**
-* * Viewing all of the rooms in the hotel.
-* * Viewing all of the hotel reservations.
+* **Viewing all of the rooms in the hotel.**
+* **Viewing all of the hotel reservations.**
 * **Adding a room to the hotel application.**
 
 ## Reserving a Room – Requirements
