@@ -26,3 +26,7 @@ The application provides four administrative scenarios:
 * Adding a room to the hotel application.
 
 ## Reserving a Room – Requirements
+The application allows customers to reserve a room. Here are the specifics:
+
+Avoid conflicting reservations. A single room may only be reserved by a single customer per a checkin and checkout date range.
+Search for recommended rooms. If there are no available rooms for the customer's date range, a search will be performed that displays recommended rooms on alternative dates. The recommended room search will add seven days to the original checkin and checkout dates to see if the hotel has any availabilities, and then display the recommended rooms/dates to the customer.
