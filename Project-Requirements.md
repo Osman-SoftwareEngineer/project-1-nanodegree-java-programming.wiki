@@ -16,3 +16,11 @@ The application provides four user scenarios:
 * **Booking a room.** Once the user has chosen a room, the app will allow them to book the room and create a reservation.
 
 * **Viewing reservations.** After booking a room, the app allows customers to view a list of all their reservations.
+
+## Admin Scenarios
+The application provides four administrative scenarios:
+
+* Displaying all customers accounts.
+* Viewing all of the rooms in the hotel.
+* Viewing all of the hotel reservations.
+* Adding a room to the hotel application.
