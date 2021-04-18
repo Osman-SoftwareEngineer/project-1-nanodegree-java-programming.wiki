@@ -10,3 +10,11 @@ The major components of the Hotel Reservation Application will consist of the fo
 3. Java collections. Finally, we'll use Java collections for in-memory storage of the data we need for the app, such as the users' names, room availability, and so on.
 
 ![](https://video.udacity-data.com/topher/2020/November/5fb3abc4_hotelreservation02/hotelreservation02.png)
+
+# [Application Architecture](https://youtu.be/QR6dXQN-eAg)
+Let's talk about the structure or architecture of the application. The app will be separated into the following layers:
+
+1. User interface (UI), including a main menu for the users who want to book a room, and an admin menu for administrative functions.
+1. Resources will act as our Application Programming Interface (API) to our UI.
+1. Services will communicate with our resources, and each other, to build the business logic necessary to provide feedback to our UI.
+1. Data models will be used to represent the domain that we're using within the system (e.g., rooms, reservations, and customers).
