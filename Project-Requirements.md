@@ -43,5 +43,5 @@ The application will have customer accounts. Each account has:
 ## Error Requirements
 The hotel reservation application handles all exceptions gracefully (user inputs included), meaning:
 
-No crashing. The application does not crash based on user input.
-No unhandled exceptions. The app has try and catch blocks that are used to capture exceptions and provide useful information to the user. There are no unhandled exceptions.
+* No crashing. The application does not crash based on user input.
+* No unhandled exceptions. The app has `try` and `catch `blocks that are used to capture exceptions and provide useful information to the user. There are no unhandled exceptions.
