@@ -24,3 +24,5 @@ The application provides four administrative scenarios:
 * Viewing all of the rooms in the hotel.
 * Viewing all of the hotel reservations.
 * Adding a room to the hotel application.
+
+## Reserving a Room – Requirements
