@@ -23,6 +23,6 @@ Let's talk about the structure or architecture of the application. The app will 
 # Layers
 An important thing to notice about this architecture is how we use layers to support modularization and decoupling. For example, If we later decided to change our UI components to a webpage instead of a command-line interface, layering would support this.
 
-Layering is achieved by ensuring there are no cross-communication calls from one layer to another.
+## Layering is achieved by ensuring there are no cross-communication calls from one layer to another.
 
 For example, a UI component should never communicate directly with a service. This would expose the service implementation to the UI and make it difficult for us to change it out later.
